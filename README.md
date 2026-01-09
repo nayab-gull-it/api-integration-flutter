@@ -67,19 +67,19 @@ Run the app:
 
 flutter run
 
-📷 Screenshots
+## 📷 Screenshots
 
 <img width="1020" height="605" alt="image" src="https://github.com/user-attachments/assets/dfba199a-f69c-4c5b-9ddc-d648735e472d" />
 <img width="1026" height="580" alt="image" src="https://github.com/user-attachments/assets/45206e5d-de6b-45f7-b4a0-a7a5e38aa7e1" />
 
 
 
-👩‍💻 Author
+## 👩‍💻 Author
 
 Nayab Gull
 Flutter Intern – DevelopersHub Corporation
 
-📄 Internship Note
+## 📄 Internship Note
 
 This project fulfills the requirements of Week 4: API Integration and Networking, including:
 
